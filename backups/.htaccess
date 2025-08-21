@@ -1,0 +1,7 @@
+# Proteger directorio de backups
+Order Deny,Allow
+Deny from all
+
+# Solo permitir acceso desde localhost (opcional)
+# Allow from 127.0.0.1
+# Allow from ::1

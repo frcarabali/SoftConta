@@ -1,0 +1,8 @@
+[18-Aug-2025 16:28:04 America/Bogota] PHP Fatal error:  Uncaught Error: Call to undefined function getAll() in /home/herrajes/softconta.herrajesbogota.com/modules/products.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/herrajes/softconta.herrajesbogota.com/modules/products.php on line 112
+[18-Aug-2025 16:28:09 America/Bogota] PHP Fatal error:  Uncaught Error: Call to undefined function getAll() in /home/herrajes/softconta.herrajesbogota.com/modules/products.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/herrajes/softconta.herrajesbogota.com/modules/products.php on line 112
